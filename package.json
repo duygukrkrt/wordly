@@ -1,0 +1,10 @@
+{
+  "name": "wordly",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal English vocabulary app with a painted fantasy world",
+  "scripts": {
+    "test": "node --test"
+  }
+}
