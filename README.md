@@ -2,20 +2,20 @@
 
 A personal app for learning English words with Turkish meanings. You add your own words, and a painted world helps you remember them.
 
-**[Open Wordly](https://claude.ai/artifact/JidxBbstxzVhf25gRazGXA)**
+**[Open Wordly](https://duygukrkrt.github.io/wordly/)**
 
-[![The world of Wordly](docs/home.webp)](https://claude.ai/artifact/JidxBbstxzVhf25gRazGXA)
+[![The world of Wordly](docs/home.webp)](https://duygukrkrt.github.io/wordly/)
 
 ## Start the app
 
-Open [Wordly](https://claude.ai/artifact/JidxBbstxzVhf25gRazGXA) in your browser. The link is private and works only for the owner's Claude account, where the words are saved.
+Open [Wordly](https://duygukrkrt.github.io/wordly/) in your browser. There is nothing to install and no account to create.
 
-You can also run it from this repository:
+You can also run it without the website:
 
 1. Click **Code**, then **Download ZIP**, and unpack it.
 2. Open `index.html` in your browser.
 
-There is nothing to install. The app starts empty: every word in it is one you wrote.
+The app starts empty: every word in it is one you wrote.
 
 ## How it works
 
@@ -45,10 +45,9 @@ Every day you reach your goal is one step on the map, and seven steps complete a
 
 ## Your data
 
-- **With the link**, your words are saved in your Claude account.
-- **With the downloaded files**, your words are saved in your browser, on your computer. Use **Dream Bazaar > Backup** to save a copy or to move them to another computer.
+Your words are saved in your browser, on your computer. Nobody else can see them, and they are not sent anywhere. Another browser or computer starts with an empty library.
 
-The two do not share words, so pick one and keep using it.
+Clearing your browser data also deletes your words, so save a copy from time to time with **Dream Bazaar > Backup**. You can load that copy on another computer.
 
 ## Project structure
 
